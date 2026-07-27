@@ -1,0 +1,20 @@
+{
+  "projects": [
+    {
+      "id": "realstate-mohith-pasi",
+      "name": "Realstate Delers Website",
+      "industry": "Real State",
+      "client": "Mohith Pasi",
+      "link": "https://mohitrealstate.netlify.app/",
+      "desc": "A real estate website created for Mohith Pasi to showcase properties and services."
+    },
+    {
+      "id": "uikey-restaurant",
+      "name": "Ukey Restaurant Website",
+      "industry": "Restaurant",
+      "client": "Ukey",
+      "link": "https://uikey.netlify.app/",
+      "desc": "A restaurant website designed to showcase food services and online presence."
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JBP Digital Hub - Turning Ideas Into Digital Success</title>
+    <meta name="description" content="JBP Digital Hub helps businesses establish a powerful online presence with modern, responsive, and conversion-focused digital solutions. Based in Jabalpur, MP.">
+    <meta name="keywords" content="JBP Digital Hub, website design, digital marketing, Jabalpur, web development, branding">
+    <meta property="og:title" content="JBP Digital Hub - Turning Ideas Into Digital Success">
+    <meta property="og:description" content="Building Professional Digital Experiences for Growing Businesses.">
+    <meta property="og:image" content="android-chrome-512x512.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon & Brand Icons -->
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="logo.svg">
+    <link rel="manifest" href="site.webmanifest">
+</head>
+<body>
+
+    <!-- Logo Animation Preloader & Offline Loader -->
+    <div id="sitePreloader" class="preloader-overlay">
+        <div class="preloader-content">
+            <div class="preloader-logo-wrap">
+                <img src="logo.svg" alt="JBP Digital Hub" class="preloader-logo">
+                <div class="preloader-ring"></div>
+                <div class="preloader-glow"></div>
+            </div>
+            <div class="preloader-status" id="preloaderStatus">
+                <span class="preloader-text">Loading Experience...</span>
+                <div class="preloader-dots">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+            <div class="offline-box" id="offlineBox" style="display: none;">
+                <div class="offline-badge"><i class="fas fa-wifi-slash"></i> No Internet Connection</div>
+                <p>Please check your network. Reconnecting automatically when online...</p>
+                <button class="btn-primary-sm mt-2" onclick="checkNetworkAndRetry()"><i class="fas fa-sync-alt"></i> Retry Connection</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Particle Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="logo">
+                <a href="#home" class="logo-link">
+                    <img src="logo.svg" alt="JBP Digital Hub Logo" class="logo-img">
+                    <span class="logo-text">JBP <span class="gold">Digital Hub</span></span>
+                </a>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list" id="navList">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#process">Our Process</a></li>
+                    <li><a href="#portfolio">Projects</a></li>
+                    <li><a href="#contact" class="btn-primary-sm">Contact Us</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Floating animated SVG symbols from poster -->
+        <div class="hero-floats">
+            <div class="float-item float-1"><i class="fas fa-globe-asia"></i></div>
+            <div class="float-item float-2"><i class="fas fa-rocket"></i></div>
+            <div class="float-item float-3"><i class="fas fa-laptop-code"></i></div>
+            <div class="float-item float-4"><i class="fas fa-chart-line"></i></div>
+            <div class="float-item float-5"><i class="fas fa-bullhorn"></i></div>
+            <div class="float-item float-6"><i class="fas fa-coins"></i></div>
+            <div class="float-item float-7"><i class="fas fa-mobile-alt"></i></div>
+            <div class="float-item float-8"><i class="fas fa-star"></i></div>
+        </div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+                <!-- Logo display in hero -->
+                <div class="hero-logo-badge">
+                    <img src="logo.svg" alt="JBP Digital Hub" class="hero-logo-img">
+                </div>
+
+                <p class="hero-tagline">
+                    <span class="tagline-dot"></span>
+                    Turning Ideas Into Digital Success
+                    <span class="tagline-dot"></span>
+                </p>
+                <h1 class="hero-title">
+                    Your Business Deserves<br>
+                    A <span class="gold gradient-text">Strong Online</span><br>
+                    Identity
+                </h1>
+                <p class="hero-desc">
+                    We build modern, fast &amp; user-friendly websites that help your business
+                    <span class="gold-text">grow</span> and <span class="gold-text">stand out</span> from the crowd.
+                    Based in Jabalpur, serving businesses across India.
+                </p>
+
+                <!-- Stats Row from poster -->
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">2+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">Client Satisfaction</span>
+                    </div>
+                </div>
+
+                <div class="hero-btns">
+                    <a href="#services" class="btn-primary btn-glow">
+                        <i class="fas fa-rocket"></i> Explore Services
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <i class="fas fa-phone-alt"></i> Get in Touch
+                    </a>
+                </div>
+
+                <!-- We work with row -->
+                <div class="we-work-with">
+                    <p class="ww-label">We Work With:</p>
+                    <div class="ww-items">
+                        <span><i class="fas fa-building"></i> Real Estate</span>
+                        <span><i class="fas fa-utensils"></i> Restaurants</span>
+                        <span><i class="fas fa-graduation-cap"></i> Education</span>
+                        <span><i class="fas fa-hotel"></i> Hotels</span>
+                        <span><i class="fas fa-ellipsis-h"></i> &amp; More</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Right: Animated Device Mockup -->
+            <div class="hero-visual">
+                <div class="device-mockup">
+                    <div class="device-screen">
+                        <div class="screen-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="screen-body">
+                            <div class="screen-nav"></div>
+                            <div class="screen-hero-block">
+                                <div class="sb-line sb-title"></div>
+                                <div class="sb-line sb-subtitle"></div>
+                                <div class="sb-btn-row">
+                                    <div class="sb-btn gold-bg"></div>
+                                    <div class="sb-btn outline-btn"></div>
+                                </div>
+                            </div>
+                            <div class="screen-cards">
+                                <div class="sc-card">
+                                    <div class="sc-icon"><i class="fas fa-laptop-code"></i></div>
+                                    <div class="sc-lines">
+                                        <div class="sc-line"></div>
+                                        <div class="sc-line short"></div>
+                                    </div>
+                                </div>
+                                <div class="sc-card">
+                                    <div class="sc-icon"><i class="fas fa-paint-brush"></i></div>
+                                    <div class="sc-lines">
+                                        <div class="sc-line"></div>
+                                        <div class="sc-line short"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Phone mockup beside laptop -->
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="ps-bar"></div>
+                            <div class="ps-content">
+                                <div class="ps-line"></div>
+                                <div class="ps-line short"></div>
+                                <div class="ps-icon"><i class="fas fa-globe-asia gold"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Glow behind device -->
+                <div class="device-glow"></div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+
+        <div class="hero-bg-glow"></div>
+        <div class="hero-bg-glow-2"></div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+        <div class="container">
+            <div class="section-title text-center reveal-up">
+                <p class="section-pre">Our Work</p>
+                <h2>Our <span class="gold">Projects</span></h2>
+                <div class="underline mx-auto"></div>
+                <p class="subtitle-text">A glimpse into some of our recent digital success stories.</p>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Projects will be dynamically loaded here by script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-title reveal-up">
+                <p class="section-pre">Who We Are</p>
+                <h2>About <span class="gold">Us</span></h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal-left">
+                    <p>At <strong>JBP Digital Hub</strong>, we build modern websites &amp; digital solutions that help your business stand out and grow online.</p>
+
+                    <div class="mission-box">
+                        <h3><i class="fas fa-bullseye gold"></i> Our Mission</h3>
+                        <p>To empower businesses with high-quality digital solutions that build trust and drive real growth.</p>
+                    </div>
+
+                    <!-- Poster tagline -->
+                    <div class="poster-tagline">
+                        <span class="pt-item"><i class="fas fa-check-circle gold"></i> Build.</span>
+                        <span class="pt-item"><i class="fas fa-check-circle gold"></i> Brand.</span>
+                        <span class="pt-item"><i class="fas fa-check-circle gold"></i> Grow.</span>
+                    </div>
+                </div>
+                <div class="about-team reveal-right">
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <i class="fas fa-user-tie fa-2x"></i>
+                        </div>
+                        <h3>Manmohan Pasi</h3>
+                        <p class="role">Founder &amp; Lead Developer</p>
+                        <p class="team-desc">Passionate about creating digital experiences that make businesses grow.</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <i class="fas fa-handshake fa-2x"></i>
+                        </div>
+                        <h3>Luckey Shrivatri</h3>
+                        <p class="role">Co-founder &amp; Investor</p>
+                        <p class="team-desc">Driving business strategy and ensuring every client gets the best value.</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <i class="fas fa-star fa-2x"></i>
+                        </div>
+                        <h3>Sakshi Uikey</h3>
+                        <p class="role">Business Development Executive &amp; Brand Ambassador</p>
+                        <p class="team-desc">Building strong client relationships and representing JBP Digital Hub's brand with excellence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section bg-darker">
+        <div class="container">
+            <div class="section-title text-center reveal-up">
+                <p class="section-pre">What We Offer</p>
+                <h2>Our <span class="gold">Services</span></h2>
+                <div class="underline mx-auto"></div>
+                <p class="subtitle-text">Comprehensive digital solutions for your business needs.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Website Design & Dev -->
+                <div class="service-card reveal-up" style="--delay: 0s">
+                    <div class="service-icon-wrap">
+                        <!-- Poster-style monitor + globe symbol -->
+                        <div class="service-icon">
+                            <i class="fas fa-desktop"></i>
+                            <span class="service-icon-badge"><i class="fas fa-globe-asia"></i></span>
+                        </div>
+                    </div>
+                    <h3>Website Design &amp; Development</h3>
+                    <p class="service-desc">Modern, Responsive &amp; SEO Friendly Websites</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check gold"></i> Business &amp; Corporate Websites</li>
+                        <li><i class="fas fa-check gold"></i> Landing Pages &amp; Portfolios</li>
+                        <li><i class="fas fa-check gold"></i> Startup &amp; Local Business Sites</li>
+                        <li><i class="fas fa-check gold"></i> E-commerce &amp; Service-Based</li>
+                        <li><i class="fas fa-check gold"></i> Real Estate &amp; Hotel Websites</li>
+                        <li><i class="fas fa-check gold"></i> Educational &amp; Healthcare Sites</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="btn-outline">Get Started <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Business Landing Pages (from poster) -->
+                <div class="service-card service-card-featured reveal-up" style="--delay: 0.15s">
+                    <div class="featured-badge"><i class="fas fa-star"></i> Popular</div>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">
+                            <i class="fas fa-bullhorn"></i>
+                            <span class="service-icon-badge"><i class="fas fa-chart-bar"></i></span>
+                        </div>
+                    </div>
+                    <h3>Business Landing Pages</h3>
+                    <p class="service-desc">High Converting Pages That Bring Real Results</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check gold"></i> Lead Generation Pages</li>
+                        <li><i class="fas fa-check gold"></i> Sales Funnel Design</li>
+                        <li><i class="fas fa-check gold"></i> Product Launch Pages</li>
+                        <li><i class="fas fa-check gold"></i> Event &amp; Campaign Pages</li>
+                        <li><i class="fas fa-check gold"></i> CTA Optimized Layouts</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="btn-outline">Get Started <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Business Branding -->
+                <div class="service-card reveal-up" style="--delay: 0.3s">
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-brush"></i>
+                            <span class="service-icon-badge"><i class="fas fa-gem"></i></span>
+                        </div>
+                    </div>
+                    <h3>Business Branding</h3>
+                    <p class="service-desc">Attractive, ATS-Friendly &amp; Professional Designs</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check gold"></i> Professional Resume Design</li>
+                        <li><i class="fas fa-check gold"></i> Company Profile Design</li>
+                        <li><i class="fas fa-check gold"></i> Business Portfolio Design</li>
+                        <li><i class="fas fa-check gold"></i> Complete Brand Identity</li>
+                        <li><i class="fas fa-check gold"></i> Logo &amp; Visual Design</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="btn-outline">Get Started <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Additional Services -->
+                <div class="service-card reveal-up" style="--delay: 0.45s">
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">
+                            <i class="fas fa-cogs"></i>
+                            <span class="service-icon-badge"><i class="fas fa-wrench"></i></span>
+                        </div>
+                    </div>
+                    <h3>Additional Services</h3>
+                    <p class="service-desc">End-to-End Support for Your Digital Journey</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check gold"></i> Responsive Mobile-Friendly Design</li>
+                        <li><i class="fas fa-check gold"></i> Website Maintenance &amp; Optimization</li>
+                        <li><i class="fas fa-check gold"></i> Hosting Setup &amp; Domain Config</li>
+                        <li><i class="fas fa-check gold"></i> Business Consultation</li>
+                        <li><i class="fas fa-check gold"></i> On Time Delivery</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="btn-outline">Get Started <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-us section">
+        <div class="container">
+            <div class="section-title text-center reveal-up">
+                <p class="section-pre">Why Us</p>
+                <h2>Why Choose <span class="gold">JBP Digital Hub?</span></h2>
+                <div class="underline mx-auto"></div>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item reveal-up" style="--delay:0s"><i class="fas fa-star gold"></i> Modern &amp; Premium Designs</div>
+                <div class="feature-item reveal-up" style="--delay:0.05s"><i class="fas fa-mobile-alt gold"></i> Mobile-Responsive Layouts</div>
+                <div class="feature-item reveal-up" style="--delay:0.1s"><i class="fas fa-chart-line gold"></i> Business-Focused Strategy</div>
+                <div class="feature-item reveal-up" style="--delay:0.15s"><i class="fas fa-tachometer-alt gold"></i> Fast Loading Websites</div>
+                <div class="feature-item reveal-up" style="--delay:0.2s"><i class="fas fa-user-check gold"></i> Professional User Experience</div>
+                <div class="feature-item reveal-up" style="--delay:0.25s"><i class="fas fa-gem gold"></i> High-Quality Visual Design</div>
+                <div class="feature-item reveal-up" style="--delay:0.3s"><i class="fas fa-comments gold"></i> Reliable Communication</div>
+                <div class="feature-item reveal-up" style="--delay:0.35s"><i class="fas fa-heart gold"></i> Client Satisfaction Focus</div>
+                <div class="feature-item reveal-up" style="--delay:0.4s"><i class="fas fa-tags gold"></i> Affordable Solutions</div>
+                <div class="feature-item reveal-up" style="--delay:0.45s"><i class="fas fa-headset gold"></i> Long-Term Support</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="process section bg-darker">
+        <div class="container">
+            <div class="section-title text-center reveal-up">
+                <p class="section-pre">How We Work</p>
+                <h2>Our <span class="gold">Process</span></h2>
+                <div class="underline mx-auto"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"><i class="fas fa-comments"></i></div>
+                    <div class="timeline-content">
+                        <h3>Business Consultation</h3>
+                        <p>Understanding your goals and vision.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-dot"><i class="fas fa-search"></i></div>
+                    <div class="timeline-content">
+                        <h3>Requirement Analysis</h3>
+                        <p>Gathering all necessary information and assets.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"><i class="fas fa-pencil-ruler"></i></div>
+                    <div class="timeline-content">
+                        <h3>Design &amp; Development</h3>
+                        <p>Crafting your custom digital solution.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-dot"><i class="fas fa-eye"></i></div>
+                    <div class="timeline-content">
+                        <h3>Client Review &amp; Revisions</h3>
+                        <p>Ensuring it meets your exact expectations.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"><i class="fas fa-vial"></i></div>
+                    <div class="timeline-content">
+                        <h3>Testing &amp; QA</h3>
+                        <p>Rigorous checks for performance and bugs.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-dot"><i class="fas fa-rocket"></i></div>
+                    <div class="timeline-content">
+                        <h3>Final Delivery</h3>
+                        <p>Launching your project to the world.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"><i class="fas fa-headset"></i></div>
+                    <div class="timeline-content">
+                        <h3>Ongoing Support</h3>
+                        <p>We're here for maintenance and updates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section bg-darker">
+        <div class="container">
+            <div class="section-title text-center reveal-up">
+                <p class="section-pre">Let's Talk</p>
+                <h2>Contact <span class="gold">Us</span></h2>
+                <div class="underline mx-auto"></div>
+                <p class="subtitle-text">Ready to turn your ideas into digital success? Reach out today.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <div class="contact-item">
+                        <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Jabalpur, Madhya Pradesh, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:manmohanpasi336@gmail.com">manmohanpasi336@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+918103089451">+91 8103089451</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon"><i class="fas fa-globe"></i></div>
+                        <div>
+                            <h4>Website</h4>
+                            <p><a href="https://jbpdigitalhub.online/" target="_blank">www.jbpdigitalhub.online</a></p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://jbpdigitalhub.online/" target="_blank" title="Website"><i class="fas fa-globe"></i></a>
+                        <a href="https://www.linkedin.com/in/manmohan-pasi-368882411" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://instagram.com/jbp.digitalhub" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/918103089451" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form reveal-right">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label><i class="fas fa-user gold"></i> Your Name</label>
+                            <input type="text" name="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-envelope gold"></i> Your Email</label>
+                            <input type="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-tag gold"></i> Subject</label>
+                            <input type="text" name="_subject" placeholder="What's this about?" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-comment-alt gold"></i> Your Message</label>
+                            <textarea name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+                        </div>
+                        <input type="hidden" name="_captcha" value="false">
+                        <button type="submit" class="btn-primary btn-block btn-glow" id="submitBtn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-logo">
+                    <img src="logo.svg" alt="JBP Digital Hub" class="footer-logo-img">
+                    <div>
+                        <span class="logo-text">JBP <span class="gold">Digital Hub</span></span>
+                        <p>Turning Ideas Into Digital Success</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://instagram.com/jbp.digitalhub" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/manmohan-pasi-368882411" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/918103089451" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 JBP Digital Hub. All Rights Reserved. | Jabalpur, MP</p>
+                <p class="footer-tagline"><em>Your Vision. Our Design. Your Success.</em></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

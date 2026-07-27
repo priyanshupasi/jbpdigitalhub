@@ -1,0 +1,18 @@
+{
+  "name": "JBP Digital Hub",
+  "short_name": "JBP Digital",
+  "description": "Turning Ideas Into Digital Success - Professional Web Design & Digital Solutions from Jabalpur, MP",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#b8860b",
+  "background_color": "#f8f7f4",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/"
+}
